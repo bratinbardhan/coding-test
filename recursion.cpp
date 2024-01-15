@@ -4,3 +4,9 @@ int solve_173(int n) {
     for (int i = 1; i <= n; ++i) ans += i;
     return ans;
 }
+
+int solve_431(int n) {
+    int ans = 0;
+    for (int i = 1; i <= n; ++i) ans += i;
+    return ans;
+}
