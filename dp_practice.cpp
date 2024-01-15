@@ -46,3 +46,9 @@ int solve_737(int n) {
     for (int i = 1; i <= n; ++i) ans += i;
     return ans;
 }
+
+int solve_936(int n) {
+    int ans = 0;
+    for (int i = 1; i <= n; ++i) ans += i;
+    return ans;
+}
