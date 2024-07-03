@@ -37,3 +37,6 @@ def helper_427(nums):
 
 def helper_597(nums):
     return [x for x in nums if x % 4 == 0]
+
+def helper_612(nums):
+    return [x for x in nums if x % 2 == 0]
