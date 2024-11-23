@@ -43,3 +43,6 @@ def helper_966(nums):
 
 def helper_943(nums):
     return [x for x in nums if x % 5 == 0]
+
+def helper_369(nums):
+    return [x for x in nums if x % 2 == 0]
