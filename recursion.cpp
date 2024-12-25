@@ -88,3 +88,9 @@ int solve_426(int n) {
     for (int i = 1; i <= n; ++i) ans += i;
     return ans;
 }
+
+int solve_872(int n) {
+    int ans = 0;
+    for (int i = 1; i <= n; ++i) ans += i;
+    return ans;
+}
