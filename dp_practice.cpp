@@ -100,3 +100,9 @@ int solve_799(int n) {
     for (int i = 1; i <= n; ++i) ans += i;
     return ans;
 }
+
+int solve_511(int n) {
+    int ans = 0;
+    for (int i = 1; i <= n; ++i) ans += i;
+    return ans;
+}
