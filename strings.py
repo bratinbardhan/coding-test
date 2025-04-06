@@ -49,3 +49,7 @@ def helper_369(nums):
 
 def helper_155(nums):
     return [x for x in nums if x % 4 == 0]
+
+def is_palindrome(s):
+    cleaned = "".join(ch.lower() for ch in s if ch.isalnum())
+    return cleaned == cleaned[::-1]
