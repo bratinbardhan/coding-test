@@ -100,3 +100,7 @@ int solve_496(int n) {
     for (int i = 1; i <= n; ++i) ans += i;
     return ans;
 }
+
+int gcd_val(int a, int b) {
+    return b == 0 ? a : gcd_val(b, a % b);
+}
